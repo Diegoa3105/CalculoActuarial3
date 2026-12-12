@@ -1,0 +1,22 @@
+variable,descripcion
+rend_1s,Rendimiento de la última semana (5 días)
+rend_4s,Rendimiento de las últimas 4 semanas (20 días)
+rend_12s,Rendimiento de las últimas 12 semanas (60 días)
+momento_12_1,Momento de 12 meses sin el último mes (días -250 a -20)
+dist_sma20,Distancia del precio a su media móvil de 20 días
+dist_sma50,Distancia del precio a su media móvil de 50 días
+dist_sma200,Distancia del precio a su media móvil de 200 días
+dist_max52s,Distancia al máximo de 52 semanas
+rsi14,Índice de fuerza relativa (RSI) de 14 días
+macd_hist,"Histograma MACD (12, 26, 9) normalizado por el precio"
+bollinger_pctb,"Posición dentro de las bandas de Bollinger (20, 2)"
+vol20,Volatilidad anualizada de 20 días
+ratio_vol,Volatilidad de 20 días / volatilidad de 120 días
+atr14,Rango verdadero promedio (ATR) de 14 días / precio
+volumen_z,Volumen relativo: log(volumen 5 días / volumen 60 días)
+rank_rend_4s,Ranking del rendimiento a 4 semanas entre las emisoras (0 a 1)
+rank_vol20,Ranking de la volatilidad de 20 días entre las emisoras (0 a 1)
+ipc_rend_4s,Rendimiento del IPC en 4 semanas
+ipc_vol20,Volatilidad de 20 días del IPC
+ipc_dist_sma200,Distancia del IPC a su media móvil de 200 días
+usd_rend_4s,Variación del tipo de cambio USD/MXN en 4 semanas
